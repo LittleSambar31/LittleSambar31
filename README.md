@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm LittleSambar31 🧩
 
-<!--
-**LittleSambar31/LittleSambar31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer. Always tinkering.
 
-Here are some ideas to get you started:
+> Mobile developer | JavaScript & Node.js | guitar 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux
+- APIs
+- side projects
+- ⚡ My first program was a calculator in BASIC.
+- Speaks Hindi & Bulgarian
+- 🌱 Learning Estonian and Norwegian
+- 🗣️ Croatian & Estonian speaker
+- 📍 Based in Cairo Egypt
+- Elixir, Perl, SQL & PostgreSQL, JavaScript & Node.js, OCaml
